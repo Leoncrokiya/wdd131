@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <meta name="author" content="Lwandle Kyle Bayanda Hlongwa">
+    <meta name="description" content="This is a meticulously crafted Todo List webpage to help track tasks.">
+    <link rel="stylesheet" href="styles/todolist.css">
+    <script src="scripts/todolist.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Todo List</h1>
+    </header>
+
+    <main>
+        <section class="todo-app" aria-label="Todo application">
+            <form id="todo-form">
+                <label for="todo-input" class="visually-hidden">New task</label>
+                <input type="text" id="todo-input" placeholder="What needs to be done?" maxlength="100" autocomplete="off" required>
+                <button type="submit" id="add-button">Add task</button>
+            </form>
+
+            <div class="task-toolbar">
+                <p><span id="task-count">0</span> tasks remaining</p>
+                <button type="button" id="clear-completed" disabled>Clear completed</button>
+            </div>
+
+            <div class="task-section">
+                <h2>My Tasks</h2>
+                <ul id="todo-list" aria-live="polite"></ul>
+                <p id="empty-message" class="empty-message">No tasks yet. Add one above!</p>
+            </div>
+
+            <div id="complete" class="task-section">
+                <h2>Completed Tasks</h2>
+                <ul id="completed-list" aria-live="polite"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> | Lwandle Kyle Bayanda Hlongwa | South Africa</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

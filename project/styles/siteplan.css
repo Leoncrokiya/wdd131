@@ -21,7 +21,6 @@ div p {
 
 p, li {
     color: var(--quaternary-color);
-    /* list-style-position: inside; */
 }
 
 ul {
